@@ -1,0 +1,15 @@
+streamlit
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pypdf
+
+langchain
+langchain-openai
+
+llama-index
+llama-index-readers-file
+llama-index-llms-openai
+
+httpx
